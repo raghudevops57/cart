@@ -1,3 +1,3 @@
 @Library('roboshop-library') _
 
-nodejs(currentBuild.getNumber())
+nodejs(10)
