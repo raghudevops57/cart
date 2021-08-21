@@ -1,3 +1,3 @@
 @Library('roboshop-library') _
 
-nodejs()
+nodejs('cart')
