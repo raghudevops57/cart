@@ -1,3 +1,3 @@
 @Library('roboshop-library') _
 
-nodejs('cart')
+nodejs(currentBuild.getNumber())
