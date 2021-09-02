@@ -7,5 +7,6 @@ module "cart" {
   COMPONENT             = "cart"
   APP_PORT              = 8080
   LB_RULE_PRIORITY      = 100
+  BACKEND               = true
 }
 
