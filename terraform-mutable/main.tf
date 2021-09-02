@@ -6,5 +6,6 @@ module "cart" {
   ENV                   = var.ENV
   COMPONENT             = "cart"
   APP_PORT              = 8080
+  LB_RULE_PRIORITY      = 100
 }
 
