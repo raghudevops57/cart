@@ -27,5 +27,10 @@ stages:
     jobs:
       - job: UploadArtifacts
         steps:
-          - script: echo Upload Artifacts
-            displayName: 'Upload Artifacts'
+          - script: cp -r node_modules server.js ${BUILD_ARTIFACTSTAGINGDIRECTORY}/.
+            displayName: 'Prepare Artifacts'
+
+          - script: |
+              cd ${BUILD_ARTIFACTSTAGINGDIRECTORY}/
+              az artifacts universal publish --organization https://dev.azure.com/DevOps-Batches/ --project="DevOps57" --scope project --feed batch57 --name cart --version 0.0.1 --description "Cart" --path .
+            displayName: 'Publish Artifacts'
