@@ -5,7 +5,7 @@ trigger:
 pool: AWS
 
 stages:
-  - stage: Sample
+  - stage: Sample1
     jobs:
       - job: J1
         steps:
@@ -17,6 +17,8 @@ stages:
               echo See https://aka.ms/yaml
             displayName: 'Run a multi-line script'
 
+  - stage: Sample2
+    jobs:
       - job: J2
         steps:
           - script: echo Hello, world!
