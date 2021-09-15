@@ -1,6 +1,6 @@
 trigger:
   tags:
-    include: "*"
+    include: ["*"]
 
 pool: AWS
 
