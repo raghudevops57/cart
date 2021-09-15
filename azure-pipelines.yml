@@ -5,26 +5,18 @@ trigger:
 pool: AWS
 
 stages:
-  - stage: Sample1
+  - stage: FindBugs
     jobs:
-      - job: J1
+      - job: FindBugs
         steps:
-          - script: echo Hello, world!
-            displayName: 'Run a one-line script'
+          - script: echo Find Bugs
+            displayName: 'Find Bugs'
+            ## Sonar Scan should happen
 
-          - script: |
-              echo Add other tasks to build, test, and deploy your project.
-              echo See https://aka.ms/yaml
-            displayName: 'Run a multi-line script'
-
-  - stage: Sample2
+  - stage: DownloadNodeJSDependencies
     jobs:
-      - job: J2
+      - job: DownloadNodeJSDependencies
         steps:
-          - script: echo Hello, world!
-            displayName: 'Run a one-line script'
+          - script: npm install
+            displayName: 'Download NodeJS dependencies'
 
-          - script: |
-              echo Add other tasks to build, test, and deploy your project.
-              echo See https://aka.ms/yaml
-            displayName: 'Run a multi-line script'
