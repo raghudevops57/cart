@@ -1,4 +1,6 @@
 trigger:
+  branches:
+    include: ["*"]
   tags:
     include: ["*"]
 
@@ -21,6 +23,7 @@ stages:
             displayName: 'Download NodeJS dependencies'
 
   - stage: UploadArtifacts
+    condition: startsWith(variables['Build.SourceBranch'], 'refs/tags/')
     jobs:
       - job: UploadArtifacts
         steps:
