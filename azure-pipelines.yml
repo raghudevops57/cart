@@ -5,11 +5,7 @@ trigger:
 pool: AWS
 
 stages:
-  - stage: string  # name of the stage (A-Z, a-z, 0-9, and underscore)
-    displayName: string  # friendly name to display in the UI
-    dependsOn: string | [ string ]
-    condition: string
-    variables: # several syntaxes, see specific section
+  - stage: Sample
     jobs:
       - job: J1
         steps:
