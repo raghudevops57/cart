@@ -20,3 +20,9 @@ stages:
           - script: npm install
             displayName: 'Download NodeJS dependencies'
 
+  - stage: UploadArtifacts
+    jobs:
+      - job: UploadArtifacts
+        steps:
+          - script: echo Upload Artifacts
+            displayName: 'Upload Artifacts'
