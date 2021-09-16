@@ -6,31 +6,9 @@ trigger:
 
 pool: AWS
 
+variables:
+  - name: COMPONENT
+    value: cart
+
 stages:
-  - stage: FindBugs
-    jobs:
-      - job: FindBugs
-        steps:
-          - script: echo Find Bugs
-            displayName: 'Find Bugs'
-            ## Sonar Scan should happen
-
-  - stage: DownloadNodeJSDependencies
-    jobs:
-      - job: DownloadNodeJSDependencies
-        steps:
-          - script: npm install
-            displayName: 'Download NodeJS dependencies'
-
-          - script: cp -r node_modules server.js ${BUILD_ARTIFACTSTAGINGDIRECTORY}/.
-            displayName: 'Prepare Artifacts'
-
-  - stage: UploadArtifacts
-    condition: startsWith(variables['Build.SourceBranch'], 'refs/tags/')
-    jobs:
-      - job: UploadArtifacts
-        steps:
-          - script: |
-              cd ${BUILD_ARTIFACTSTAGINGDIRECTORY}/
-              az artifacts universal publish --organization https://dev.azure.com/DevOps-Batches/ --project="DevOps57" --scope project --feed batch57 --name cart --version ${BUILD_SOURCEBRANCHNAME} --description "Cart" --path .
-            displayName: 'Publish Artifacts'
+  - template: nodejs.yml@templates
