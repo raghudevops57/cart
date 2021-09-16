@@ -10,10 +10,9 @@ resources:
   repositories:
     - repository: templates
       name: azure-pipeline-templates
-      
+
 variables:
-  - name: COMPONENT
-    value: cart
+  COMPONENT: "cart"
 
 stages:
   - template: nodejs.yml@templates
