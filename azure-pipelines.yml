@@ -33,5 +33,5 @@ stages:
           - script: |
               env
               cd ${BUILD_ARTIFACTSTAGINGDIRECTORY}/
-              az artifacts universal publish --organization https://dev.azure.com/DevOps-Batches/ --project="DevOps57" --scope project --feed batch57 --name cart --version 0.0.1 --description "Cart" --path .
+              az artifacts universal publish --organization https://dev.azure.com/DevOps-Batches/ --project="DevOps57" --scope project --feed batch57 --name cart --version ${BUILD_SOURCEBRANCHNAME} --description "Cart" --path .
             displayName: 'Publish Artifacts'
