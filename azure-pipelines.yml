@@ -9,6 +9,7 @@ pool: AWS
 resources:
   repositories:
     - repository: templates
+      type: git
       name: azure-pipeline-templates
 
 variables:
