@@ -14,5 +14,9 @@ terraform {
 module "ami" {
   source                = "git::https://dev.azure.com/DevOps-Batches/DevOps57/_git/terraform-ami"
   COMPONENT             = "cart"
+  APP_VERSION           = var.APP_VERSION
+  APP_PORT              = 8080
 }
 
+
+variable "APP_VERSION" {}
