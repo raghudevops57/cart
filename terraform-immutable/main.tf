@@ -1,13 +1,14 @@
 module "cart" {
   source                = "git::https://dev.azure.com/DevOps-Batches/DevOps57/_git/terraform-mutable//app-components"
   INSTANCE_TYPE         = var.INSTANCE_TYPE
-  SPOT_INSTANCE_COUNT   = var.SPOT_INSTANCE_COUNT
-  OD_INSTANCE_COUNT     = var.OD_INSTANCE_COUNT
   ENV                   = var.ENV
   COMPONENT             = "cart"
   APP_PORT              = 8080
   LB_RULE_PRIORITY      = 100
-  BACKEND               = true
+  //BACKEND               = true
   APP_VERSION           = var.APP_VERSION
+  CAPACITY              = var.CAPACITY
+  CAP_MIN               = var.CAP_MIN
+  CAP_MAX               = var.CAP_MAX
 }
 
