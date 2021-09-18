@@ -1,5 +1,5 @@
 module "cart" {
-  source                = "git::https://dev.azure.com/DevOps-Batches/DevOps57/_git/terraform-mutable//app-components"
+  source                = "git::https://dev.azure.com/DevOps-Batches/DevOps57/_git/terraform-immutable//app-components"
   INSTANCE_TYPE         = var.INSTANCE_TYPE
   ENV                   = var.ENV
   COMPONENT             = "cart"

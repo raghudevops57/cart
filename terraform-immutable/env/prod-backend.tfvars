@@ -1,4 +1,4 @@
 bucket            = "terraform-b57"
-key               = "mutable/cart/prod/terraform.tfstate"
+key               = "immutable/cart/prod/terraform.tfstate"
 region            = "us-east-1"
 dynamodb_table    = "terraform"
