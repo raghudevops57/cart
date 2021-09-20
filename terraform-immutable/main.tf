@@ -5,7 +5,7 @@ module "cart" {
   COMPONENT             = "cart"
   APP_PORT              = 8080
   LB_RULE_PRIORITY      = 100
-  //BACKEND               = true
+  BACKEND               = true
   APP_VERSION           = var.APP_VERSION
   CAPACITY              = var.CAPACITY
   CAP_MIN               = var.CAP_MIN
