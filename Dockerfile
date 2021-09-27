@@ -1,6 +1,6 @@
 FROM          node
 RUN           mkdir /app
-RUN           useradd roboshop
+RUN           useradd -d /app roboshop
 RUN           chown roboshop:roboshop -R /app
 USER          roboshop
 WORKDIR       /app
