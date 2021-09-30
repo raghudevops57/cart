@@ -35,7 +35,7 @@ spec:
           imagePullPolicy: {{ .Values.image.pullPolicy }}
           envFrom:
             - configMapRef:
-                name: {{ include "user.fullname" . }}
+                name: {{ include "cart.fullname" . }}
           ports:
             - name: http
               containerPort: 80

@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: ConfigMap
 metadata:
-  name: {{ include "user.fullname" . }}
+  name: {{ include "cart.fullname" . }}
 data:
   REDIS_HOST: redis-master
   CATALOGUE_HOST: catalogue
