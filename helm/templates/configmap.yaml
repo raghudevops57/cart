@@ -5,6 +5,6 @@ metadata:
 data:
   REDIS_HOST: redis-master
   CATALOGUE_HOST: catalogue:8080
-  CATALOGUE_PORT: 8080
+  CATALOGUE_PORT: "8080"
 
 
