@@ -4,5 +4,5 @@ metadata:
   name: {{ include "cart.fullname" . }}
 data:
   REDIS_HOST: redis-master
-  CATALOGUE_HOST: catalogue
+  CATALOGUE_HOST: catalogue:8080
 
